@@ -12,7 +12,7 @@ export default function HomeDashboard() {
             I’m a multidisciplinary developer based in Seattle, working across
             software, marketing, data, and fiber arts.
           </p>
-          <Link className="home-work-link" to="/portfolio">Select work <span aria-hidden="true">↗</span></Link>
+          <Link className="home-work-link" to="/portfolio">Select work</Link>
         </div>
         <img className="home-photo-strip" src={photoStrip} alt="Hiatt smiling in two portraits" />
       </section>
