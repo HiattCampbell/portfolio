@@ -66,6 +66,6 @@ export default function Project({project}) {
  {isSolace ? <SolaceMockup slide={current}/> : (/\.(png|jpe?g|svg)$/i.test(project.pictures[current]) ? <img className="sliderImg" src={project.pictures[current]} alt={project.title+' project screenshot '+(current+1)}/> : <video className="sliderImg" autoPlay loop><source src={project.pictures[current]} type="video/mp4"/></video>)}
  <div className="arrows"><FaArrowAltCircleLeft className="left-arrow" onClick={()=>setCurrent((current+length-1)%length)}/><FaArrowAltCircleRight className="right-arrow" onClick={()=>setCurrent((current+1)%length)}/></div>
  </div><div className="projectTextContainer"><h2 className="projectTitle">{project.title}</h2><p className="projectDescription">{project.description}</p>
- <a className="repoButton" style={{display:'inline-block',backgroundColor:'#000099',color:'#faf9f6',padding:'8px 20px',borderRadius:24,fontSize:20,textDecoration:'none'}} href={project.link===false?project.repository:project.link} target="_blank" rel="noreferrer">{project.link===false?'Visit repository':'Visit site'}</a>
+ <a className="repoButton" style={{display:'inline-block',backgroundColor:'var(--deep-slate)',color:'var(--ink)',padding:'8px 20px',borderRadius:24,fontSize:20,textDecoration:'none'}} href={project.link===false?project.repository:project.link} target="_blank" rel="noreferrer">{project.link===false?'Visit repository':'Visit site'}</a>
  </div></div>{project.title!=='Movie Ratings'&&<hr className="portfolioHr"/>}</div>;
 }

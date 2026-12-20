@@ -1,71 +1,16 @@
-body {
-  font-family: 'HelveticaNeue-Thin';
-  background-color: #faf9f6;
-  margin: 10000px 0 0;
-}
-
 #root {
   min-height: 100vh;
-  margin: 0;
   display: flex;
   flex-direction: column;
 }
 
-h1 {
-  color: #000099;
-  letter-spacing: 1px;
-  font-family: 'Canela Deck Web, Palatino Linotype', serif;
-  text-align: center;
+.portfolioTitle, .aboutTitle, .contact-title {
+  font-size: clamp(64px, 10vw, 140px);
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.15;
 }
 
-h2 {
-  color: #000099;
-  font-weight: 200;
-  font-family: 'HelveticaNeue';
-}
-
-h3,
-h4,
-h5,
-h6 {
-  font-weight: 100;
-}
-
-h2 {
-  font-size: 32px;
-}
-
-.portfolioTitle,
-.aboutTitle,
-.contactTitle {
-  font-size: 128px;
-}
-
-.about,
-.homeContainer,
-.portfolio-container,
-.contact-container {
+.about, .homeContainer, .portfolio-container, .contact-container {
   margin-top: 96px;
-}
-
-@media only screen and (max-width: 390px) {
-  .portfolioTitle,
-  .aboutTitle,
-  .contact-title {
-    font-size: 72px;
-  }
-  .about,
-  .homeContainer,
-  .portfolio-container,
-  .contact-container {
-    margin-top: 40px;
-  }
-}
-
-@media only screen and (min-width: 390px) and (max-width: 769px) {
-  .portfolioTitle,
-  .aboutTitle,
-  .contact-title {
-    font-size: 96px;
-  }
 }

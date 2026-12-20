@@ -8,9 +8,9 @@
 }
 
 .banner {
-  background-color: #000099;
+  background-color: var(--deep-slate);
   padding: 16px 0;
-  color: #faf9f6;
+  color: var(--ink);
   overflow: hidden;
   white-space: nowrap;
 }
@@ -38,3 +38,5 @@
     font-size: 24px;
   }
 }
+
+.banner { background-color: var(--deep-slate); }

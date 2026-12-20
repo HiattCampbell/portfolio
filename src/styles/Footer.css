@@ -26,3 +26,5 @@
     opacity: 1;
   }
 }
+
+.github-img { filter: brightness(0) invert(1); }

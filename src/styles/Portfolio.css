@@ -57,7 +57,7 @@
 
 .arrows {
   font-size: 150%;
-  color: #000099;
+  color: var(--ink);
 }
 
 .arrows:hover {
@@ -65,7 +65,7 @@
 }
 
 .portfolioHr {
-  border-top: 1px solid #000099;
+  border-top: 1px solid var(--deep-slate);
   width: 75%;
 }
 
@@ -90,8 +90,8 @@
 }
 
 input[type='submit'] {
-  background-color: #000099;
-  color: #faf9f6;
+  background-color: var(--ink);
+  color: var(--ink);
   width: 50%;
   padding: 8px;
   margin: 0px;
@@ -117,4 +117,10 @@ input[type='submit'] {
   .projectDescription {
     max-width: 100%;
   }
+}
+
+.portfolioTitle {
+  font-size: clamp(64px, 10vw, 140px);
+  font-style: normal;
+  text-align: center;
 }
