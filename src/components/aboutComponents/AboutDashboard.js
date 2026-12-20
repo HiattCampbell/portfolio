@@ -10,7 +10,13 @@ export default class AboutDashboard extends Component {
           <div className="aboutTextContainer">
             <h1 className="aboutTitle">About</h1>
             <p>
-              Hiatt is a Software Developer based in the Greater Seattle Area, blending a creative vision with technical expertise. In her recent role, she played a pivotal part in developing, maintaining, and optimizing a marketing website. Beyond front-end development, her computer science background has strengthened her skills in algorithms, data structures, and systems programming, preparing her to tackle complex software challenges. Proficient in C++, Python, SQL, and JavaScript/TypeScript, with experience designing and integrating RESTful APIs, building database-driven applications, and working with backend frameworks, she brings a detail-oriented and problem-solving mindset to every project.
+              I’m a multidisciplinary professional based in Seattle with a background in web development, digital marketing, and analytics. I’m interested in how creative design, technical development, and data can work together to build more thoughtful digital experiences.
+            </p>
+            <p style={{ marginTop: '1em' }}>
+              My experience includes developing and maintaining marketing websites, building React applications, supporting A/B testing, and using analytics to inform decisions. I hold a degree in applied computer science and enjoy bringing a technical perspective to creative projects.
+            </p>
+            <p style={{ marginTop: '1em' }}>
+              Outside of work, I’m a fiber artist who loves sewing, knitting, and working with physical materials. That hands-on approach to making also influences how I think about design and development.
             </p>
           </div>
         </div>
