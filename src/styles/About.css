@@ -108,3 +108,8 @@
 
 .aboutTextContainer { width: 100%; text-align: center; }
 .about .aboutTitle { text-align: center; }
+
+.aboutTextContainer > p {
+  max-width: 720px;
+  margin-inline: auto;
+}
