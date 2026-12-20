@@ -14,9 +14,7 @@
   padding: clamp(32px, 6vw, 90px) clamp(24px, 6vw, 80px);
 }
 
-.home-copy {
-  container-type: inline-size;
-}
+.home-copy { container-type: inline-size; }
 
 .home-copy h1 {
   font-size: min(37cqw, 280px);
@@ -26,19 +24,6 @@
   transform-origin: bottom left;
   text-align: left;
   margin: 0 0 0.2em;
-}
-
-.name-line {
-  display: block;
-}
-
-.name-initial {
-  display: inline-block;
-  font-size: 1.5em;
-  line-height: 0;
-  margin-right: -0.04em;
-  transform: scaleY(1.12);
-  transform-origin: bottom right;
 }
 
 .intro-paragraph {
