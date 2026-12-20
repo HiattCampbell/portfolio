@@ -102,3 +102,6 @@
 }
 
 .aboutTitle { font-size: clamp(64px, 10vw, 140px); font-style: normal; }
+
+.aboutContainer { width: min(760px, 100%); }
+.aboutTextContainer { margin: 0; }
