@@ -14,3 +14,16 @@
 .about, .homeContainer, .portfolio-container, .contact-container {
   margin-top: 96px;
 }
+
+/* Keep portfolio buttons transparent and consistent with the page. */
+.repoButton, .connectButton, .home-work-link {
+  background: transparent !important;
+  color: var(--ink);
+  border: 1px solid var(--ink) !important;
+  border-radius: 999px;
+}
+.repoButton:hover, .connectButton:hover, .home-work-link:hover {
+  background: transparent !important;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
