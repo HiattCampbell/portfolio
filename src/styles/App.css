@@ -41,3 +41,15 @@
 }
 .contact-link { width: auto; }
 .contact-button { display: flex; justify-content: center; }
+
+/* Keep the homepage lettering unchanged; give smaller page headings more presence. */
+.portfolioTitle, .aboutTitle, .contact-title {
+  font-size: clamp(56px, 12vw, 164px);
+  -webkit-text-stroke: 0.35px currentColor;
+}
+/* Fine stitches between projects. */
+.portfolioHr {
+  height: 10px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='10' viewBox='0 0 12 10'%3E%3Cpath d='M3.5 2.5l5 5m0-5l-5 5' fill='none' stroke='%23fff' stroke-width='1.15' stroke-linecap='round'/%3E%3C/svg%3E");
+  opacity: 0.7;
+}
