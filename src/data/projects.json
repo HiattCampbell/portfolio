@@ -2,11 +2,13 @@
   {
     "index": 3,
     "title": "Solace Nutrition",
-    "description": "Solace is an iPhone nutrition journal designed to reduce food noise through supportive, conversational coaching. I built the SwiftUI interface, a local meal journal and daily nutrition dashboard, with flexible meal logging, editable entries and optional AI coaching. The Swift package includes tests for meal recognition, corrections and nutrition estimates.",
+    "description": "Solace is an iPhone nutrition journal designed to reduce food noise through supportive, conversational coaching. I built the SwiftUI interface, a local meal journal and daily nutrition dashboard, with flexible meal logging, editable entries and optional AI coaching. The Swift package includes tests for meal recognition, corrections and nutrition estimates. Illustrated previews use sample data.",
     "link": false,
     "repository": "https://github.com/HiattCampbell/Solace-Nutrition-Portfolio",
     "pictures": [
-      "/projects/solace-preview.svg"
+      "/projects/solace-today.jpg",
+      "/projects/solace-coach.jpg",
+      "/projects/solace-journal.jpg"
     ]
   },
   {
