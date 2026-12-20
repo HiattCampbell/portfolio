@@ -163,3 +163,5 @@ input[type='submit'] {
 @media (max-width: 769px) {
   .projectContainer { grid-template-columns: minmax(0, 1fr); }
 }
+
+.projectTitle { font-weight: 400; }
