@@ -1,6 +1,5 @@
 import { Component } from 'react';
 import { Link } from 'react-router-dom';
-import profileImg from '../../images/profileImg.png';
 import '../../styles/About.css';
 
 export default class AboutDashboard extends Component {
@@ -8,9 +7,6 @@ export default class AboutDashboard extends Component {
     return (
       <div className="about">
         <div className="aboutContainer">
-          <div>
-            <img className="headshot" src={profileImg} alt="Headshot of Hiatt" />
-          </div>
           <div className="aboutTextContainer">
             <h1 className="aboutTitle">About</h1>
             <p>
@@ -19,7 +15,7 @@ export default class AboutDashboard extends Component {
           </div>
         </div>
         <button className="connectButton">
-          <Link className="connectLink" href="" to={`/contact`}>
+          <Link className="connectLink" href="" to="/contact">
             <p className="connectLink">Connect</p>
           </Link>
         </button>
