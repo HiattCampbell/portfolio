@@ -23,7 +23,7 @@
 }
 
 .home-copy h1 {
-  font-size: min(37cqw, 360px);
+    font-size: min(37cqw, 280px);
   line-height: 0.88;
   width: fit-content;
   transform: skewX(-14deg);
