@@ -27,3 +27,17 @@
   text-decoration: underline;
   text-underline-offset: 4px;
 }
+
+.repoButton, .connectButton, .connectButton .connectLink, .home-work-link, .contact-link {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: 400;
+}
+.connectButton, .contact-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  box-sizing: border-box;
+}
+.contact-link { width: auto; }
+.contact-button { display: flex; justify-content: center; }
