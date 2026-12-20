@@ -105,3 +105,6 @@
 
 .aboutContainer { width: min(760px, 100%); }
 .aboutTextContainer { margin: 0; }
+
+.aboutTextContainer { width: 100%; text-align: center; }
+.about .aboutTitle { text-align: center; }
