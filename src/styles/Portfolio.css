@@ -124,3 +124,13 @@ input[type='submit'] {
   font-style: normal;
   text-align: center;
 }
+
+/* White cross stitches between projects */
+.portfolioHr {
+  border: 0;
+  height: 14px;
+  margin: 28px auto;
+  width: 75%;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='14' viewBox='0 0 16 14'%3E%3Cpath d='M3 3l9 8M12 3l-9 8' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E") repeat-x center;
+  opacity: 0.85;
+}
