@@ -134,3 +134,32 @@ input[type='submit'] {
   background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='14' viewBox='0 0 16 14'%3E%3Cpath d='M3 3l9 8M12 3l-9 8' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E") repeat-x center;
   opacity: 0.85;
 }
+
+/* Use a consistent frame for every project preview. */
+.projectListContainer {
+  width: min(1040px, calc(100% - 48px));
+  margin: 0 auto;
+}
+.projectContainer {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  align-items: center;
+  gap: clamp(24px, 4vw, 48px);
+  margin: 40px 0;
+  min-height: 0;
+}
+.projectTextContainer { margin: 0; min-width: 0; float: none; }
+.projectTitle { margin: 0; }
+.projectDescription { max-width: none; }
+.slider { width: 100%; min-width: 0; }
+.sliderImg {
+  display: block;
+  width: 100% !important;
+  height: auto !important;
+  aspect-ratio: 12 / 7;
+  object-fit: contain;
+  background: var(--deep-slate);
+}
+@media (max-width: 769px) {
+  .projectContainer { grid-template-columns: minmax(0, 1fr); }
+}
