@@ -17,6 +17,9 @@
 .home-copy h1 {
   font-size: clamp(76px, 12vw, 180px);
   line-height: 0.88;
+  width: fit-content;
+  transform: skewX(-14deg);
+  transform-origin: bottom left;
   text-align: left;
   margin: 0 0 0.35em;
 }
